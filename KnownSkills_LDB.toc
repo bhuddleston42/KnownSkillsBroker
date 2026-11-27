@@ -3,6 +3,7 @@
 ## Notes: Shows learned skills and their ranks in a LibDataBroker tooltip.
 ## Author: Baraius
 ## Version: 1.0.2
+## X-Curse-Project-ID: 1836154
 ## OptionalDeps: Bazooka, EllesmereUI
 ## IconTexture: 133741
 
