@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Known Skills Broker
+## Notes: Shows learned skills and their ranks in a LibDataBroker tooltip.
+## Author: Baraius
+## Version: 1.0.2
+## OptionalDeps: Bazooka, EllesmereUI
+## IconTexture: 133741
+
+Libs\LibStub.lua
+Libs\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1.lua
+Broker.lua
