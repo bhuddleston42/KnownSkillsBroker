@@ -1,28 +1,16 @@
 # Known Skills Broker
 
-See learned skills and actual ranks from your broker bar.
+A quick reference for the skills your current character has actually learned, available from a LibDataBroker display.
 
-For **World of Warcraft: Forever** (interface 16001).
+- Lists learned skills with their current and maximum ranks.
+- Keeps the information in a compact tooltip instead of a separate full-size window.
+- Uses the character’s learned skill data.
 
-- Lists the character’s learned skills and current/max ranks.
-- Quick reference without opening a separate full-size window.
-- Designed for LibDataBroker displays.
+## Setup
 
-## Requirements
+For WoW Forever. No parent addon is required; the broker libraries are included. Use a LibDataBroker display such as Bazooka and enable **Known Skills**.
 
-No required addon dependencies.
-
-Optional integrations: Bazooka, EllesmereUI.
-
-A LibDataBroker display such as Bazooka is needed to show broker controls.
-
-## Controls
-
-Use the Known Skills broker object.
-
-## Installation
-
-Install through CurseForge or extract the ZIP into your Forever Interface/AddOns folder. Keep the packaged folder name `KnownSkills_LDB` unchanged; this also preserves existing saved settings. Enable the listed dependencies.
+[Source code](https://github.com/bhuddleston42/KnownSkillsBroker) · [Report an issue](https://github.com/bhuddleston42/KnownSkillsBroker/issues)
 
 ## Publishing
 
