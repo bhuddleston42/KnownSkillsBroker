@@ -8,7 +8,15 @@ A quick reference for the skills your current character has actually learned, av
 
 ## Setup
 
-For WoW Forever. No parent addon is required; the broker libraries are included. Use a LibDataBroker display such as Bazooka and enable **Known Skills**.
+For WoW Forever. No parent addon is required; the broker libraries are included.
+
+## Put it on your bar
+
+A broker is a small icon or live readout from an addon. Choose **Known Skills** to check the skills your character has learned.
+
+- **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
+- **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
+- **Standalone bars** — Try the new [Broker Warden](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
 
 [Source code](https://github.com/bhuddleston42/KnownSkillsBroker) · [Report an issue](https://github.com/bhuddleston42/KnownSkillsBroker/issues)
 
