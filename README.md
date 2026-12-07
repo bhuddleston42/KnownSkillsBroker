@@ -2,6 +2,8 @@
 
 A quick reference for the skills your current character has actually learned, available from a LibDataBroker display.
 
+![Learned skills grouped by category](https://media.forgecdn.net/attachments/2315/998/known-skills-png.png)
+
 - Lists learned skills with their current and maximum ranks.
 - Keeps the information in a compact tooltip instead of a separate full-size window.
 - Uses the character’s learned skill data.
@@ -10,7 +12,7 @@ A quick reference for the skills your current character has actually learned, av
 
 For WoW Forever. No parent addon is required; the broker libraries are included.
 
-## Put it on your bar
+## What's a broker?
 
 A broker is a small icon or live readout from an addon. Choose **Known Skills** to check the skills your character has learned.
 
